@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
 * {
   padding: 0;
   margin: 0;
@@ -6,60 +7,76 @@
   list-style: none;
   font-family: "Rubik", sans-serif;
 }
+
 :root {
-  --font-color-main: #332464;
-  --white-color: #fff;
+  --font-color-main: #ffffff;
+  --white-color: #121212;
+  --card-color: #1a1a1a;
+  --border-color: #333;
 }
+
 body {
-  background-color: #B4D6F3;
+  background-color: #000000;
 }
 
 #screen {
-  background-color: #E0EEFA;
+  background-color: #0a0a0a;
   width: 100%;
 }
+
+/* Navigation */
+
 nav {
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 70px;
-  background-color: var(--font-color-main);
+  background-color: #000;
+  border-bottom: 1px solid var(--border-color);
 }
+
 nav ul {
   display: flex;
   gap: 2pc;
 }
+
 nav ul li a {
-  color: var(--white-color);
+  color: #ffffff;
   font-size: 18px;
 }
+
 .active {
-  background-color: var(--white-color);
-  color: var(--font-color-main);
+  background-color: #ffffff;
+  color: #000;
   border-radius: 100px;
   padding: 8px 15px;
 }
 
-/* main section */
+/* Main Section */
+
 .section{
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 10px 40px;
 }
+
 .date {
   text-align: left;
   font-weight: 500;
   font-size: 20px;
   padding: 30px 0;
-  color: var(--font-color-main);
+  color: #ffffff;
 }
+
 .button{
   font-size: 20px;
-  color: var(--font-color-main);
+  color: #ffffff;
 }
-/* section-box */
+
+/* Section Box */
+
 .section-box{
   width: auto;
   height: 100%;
@@ -67,21 +84,26 @@ nav ul li a {
   display: flex;
   justify-content: center;
 }
+
 .add-section{
   min-width: 280px;
   height: 250px;
   top: -60rem;
   border-radius: 40px;
-  border: 1px solid var(--white-color);
+  border: 1px solid var(--border-color);
   position: absolute;
   transition: .4s ease-in;
-  background-color: var(--font-color-main);
+  background-color: var(--card-color);
 }
+
 .add-section-title{
   text-align: center;
-  color: var(--white-color);
+  color: #ffffff;
   padding-top: 40px;
 }
+
+/* Search */
+
 .search {
   margin-top: 20px;
   width: 80%;
@@ -92,9 +114,10 @@ nav ul li a {
   display: flex;
   justify-content: center;
   align-items: center;
-  box-shadow: 1px 2px 2px var(--font-color-main);
-  background-color: var(--white-color);
+  background-color: #1f1f1f;
+  border: 1px solid var(--border-color);
 }
+
 .search-icon {
   width: 15px;
   height: 50px;
@@ -103,41 +126,55 @@ nav ul li a {
   justify-content: center;
   align-items: center;
 }
+
 .search-icon i {
   font-size: 18px;
-  color: var(--font-color-main);
+  color: #ffffff;
 }
+
 .search input {
   width: 80%;
   padding: 8px;
   font-size: 15px;
-  color: var(--font-color-main);
+  color: #ffffff;
   border: none;
   outline: none;
+  background: transparent;
 }
+
 .search input::placeholder {
-  color: var(--font-color-main);
+  color: #aaa;
 }
+
+/* Messages */
+
 .messages{
-  color: var(--white-color);
+  color: #ffffff;
   font-size: 15px;
   text-align: center;
   padding: 30px 0;
   font-weight: 500;
   margin-top: 10px;
 }
+
 .normal-message{
   display: block;
 }
+
 .error-message{
   display: none;
 }
+
 .added-message{
   display: none;
 }
+
+/* Weather Boxes */
+
 .city-box{
   gap: 10px;
 }
+
 .box {
   width: 100%;
   height: auto;
@@ -149,6 +186,7 @@ nav ul li a {
   align-items: center;
   margin-bottom: 40px;
 }
+
 .weather-box {
   height: 180px;
   min-width: 280px;
@@ -157,23 +195,28 @@ nav ul li a {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--font-color-main);
+  background-color: var(--card-color);
+  border: 1px solid var(--border-color);
 }
+
 .name {
   padding-left: 40px;
   width: 220px;
   display: flex;
   flex-direction: column;
   gap: 5px;
-  color: var(--white-color);
+  color: #ffffff;
   height: auto;
 }
+
 .city-name {
   font-size: 20px;
 }
+
 .weather-temp {
   font-size: 60px;
 }
+
 .weather-icon {
   padding: 0 20px;
   width: 220px;
@@ -182,19 +225,27 @@ nav ul li a {
   align-items: center;
   justify-content: center;
 }
+
 .weather-icon img {
   width: 100%;
 }
+
+/* Responsive */
+
 @media screen and (min-width: 430px) {
+
   #screen {
     max-width: 50%;
     min-width: 450px;
     height: 100%;
     margin: 50px auto;
     border-radius: 20px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.494);
+    background-color: #0a0a0a;
+    box-shadow: 0 0 20px rgba(255,255,255,0.08);
   }
+
   nav{
     border-radius: 0 0 20px 20px;
   }
+
 }
