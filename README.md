@@ -2,6 +2,7 @@
 
 A modern weather application that shows real-time weather information and a 6-day forecast for any city. The app uses a weather API to fetch live data and displays temperature, humidity, and weather conditions with a clean user interface.
 
+Using HTML , CSS,JS
 🚀 Features
 
 🌍 Search weather by city name
